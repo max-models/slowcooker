@@ -74,7 +74,7 @@ dictionary of a Python file and writes the profiles.
 ## Development
 
 ``` bash
-make lint     # ruff check, ruff format --check, ssort, pyright
+make lint     # the pre-commit hooks on every file, and pyright
 make test     # pytest with coverage
 make docs-dev # the documentation site, live
 ```
